@@ -12,6 +12,9 @@
 # Vite SSR bundle
 /bootstrap/ssr
 
+# File-backed sessions
+/storage/framework/sessions/
+
 # Local environment
 .env
 /.cargo/config.local.toml
