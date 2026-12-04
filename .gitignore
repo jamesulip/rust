@@ -4,17 +4,11 @@
 # Node and Vite
 /node_modules
 /.vite
-
-# Vite build output and dev server hot file
 /public/build
 /public/hot
-
-# Vite SSR bundle
 /bootstrap/ssr
 
-# File-backed sessions
-/storage/framework/sessions/
-
-# Local environment
+# Local Environment
 .env
 /.cargo/config.local.toml
+/storage/framework/sessions/
